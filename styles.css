@@ -114,3 +114,10 @@ main { padding-bottom: 120px; }
 .sprout { margin: 32px 0 0; }
 .sprout img { width: 100%; border-radius: 12px; }
 .sprout + .row2 { margin-top: 24px; }
+
+.vids { display: flex; justify-content: center; gap: 100px; margin-top: 32px; }
+.vids figure { margin: 0; width: 240px; }
+.vids video { display: block; width: 100%; aspect-ratio: 536 / 954; border-radius: 20px; background: #eee; object-fit: cover; }
+.vids .cap { text-align: left; }
+.vids + p { margin-top: 24px; }
+@media (max-width: 600px) { .vids { gap: 12px; } .vids figure { width: 50%; } }
