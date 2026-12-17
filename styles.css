@@ -121,3 +121,10 @@ main { padding-bottom: 120px; }
 .vids .cap { text-align: left; }
 .vids + p { margin-top: 24px; }
 @media (max-width: 600px) { .vids { gap: 12px; } .vids figure { width: 50%; } }
+
+.decision { margin-top: 32px; padding: 4px 0 4px 16px; border-left: 2px solid var(--blue); }
+.decision .label { color: var(--blue); }
+.decision .d-title { font-weight: 600; margin-top: 6px; }
+.decision .d-title + p { margin-top: 4px; color: var(--ink-80); }
+.fig.sm + .fig.sm { margin-top: 24px; }
+.sec .fig + p, .sec .row2 + p, .sec .row3 + p { margin-top: 32px; }
