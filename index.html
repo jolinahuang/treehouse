@@ -4,442 +4,230 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Treehouse · Jolina Huang</title>
-<meta name="description" content="Case study: redesigning a dorm lounge at Penn with neurodivergent students. Co-design, testing, and three budget versions.">
-<link rel="preload" href="fonts/figtree-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Case study: redesigning a dorm lounge at Penn with neurodivergent students.">
+<link rel="preload" href="fonts/rethink-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<main>
 
-<main id="top">
-
-<!-- HERO -->
-<section class="case-hero">
-  <div class="wrap">
-    <p class="eyebrow">Case Study</p>
-    <h1>Redesigning a dorm lounge so no one person makes it feel taken</h1>
-    <p class="lead">The Treehouse · Team project at the University of Pennsylvania</p>
-
+<header class="hero">
+  <div class="hero-top">
+    <div>
+      <span class="pill">Case Study</span>
+      <h1>Redesigning a dorm lounge with neurodivergent students</h1>
+      <p class="sub">Product Designer <b>@Penn IPD</b></p>
+    </div>
     <div class="meta">
-      <div><p class="label">Role</p><p>Product Designer</p></div>
-      <div><p class="label">Timeline</p><p>1 semester (Fall 2026)</p></div>
-      <div><p class="label">Team</p><p>Jolina Huang, Yun Lee, Chloe Wang</p></div>
-      <div><p class="label">Skills</p><p>Co-design, User Research, Prototyping, Usability Testing, Stakeholder Management</p></div>
+      <div><p class="k">Role</p><p>Product Designer</p></div>
+      <div><p class="k">Timeline</p><p>1 Semester</p></div>
+      <div><p class="k">Team</p><p>Yun Lee<br>Chloe Wang</p></div>
+      <div><p class="k">Skills</p><p>Co-design<br>User Research<br>Prototyping<br>Usability Testing</p></div>
     </div>
   </div>
-  <div class="wrap">
-    <figure class="banner"><img src="assets/hero.webp" alt="Isometric 3D model of the Greenhouse lounge with glass walls, a garden outside, and a small avatar marked You near the entrance"></figure>
+  <figure class="hero-img"><img src="assets/hero.webp" alt="Isometric 3D model of the Greenhouse lounge with glass walls and a garden outside"></figure>
+</header>
+
+<section class="sec">
+  <p class="label">Introduction</p>
+  <h2>A semester redesigning a lounge almost no one uses, with the students it should serve.</h2>
+  <div class="row2">
+    <figure><img src="assets/site-greenhouse.webp" alt="The Greenhouse lounge with glass walls and students on couches"></figure>
+    <figure><img src="assets/codesign-a.webp" alt="Students on a couch during a co-design session in the Greenhouse"></figure>
+  </div>
+  <p style="margin-top:32px">The Greenhouse is a lounge in Gregory College House, a dorm at Penn. For IPD 5280, my team of three partnered with Dr. Roberson, Gregory's house director, to redesign it for all residents while centering neurodivergent students. We did pretty much everything together, from sensory mapping and interviews to zoning, testing, and developing the designs. My part involved:</p>
+  <ul style="margin-top:16px">
+    <li>Communicating with Dr. Roberson, our stakeholder, all semester</li>
+    <li>Leading our low and medium cost budget plans and materials lists</li>
+    <li>Leading our presentation materials and visual system</li>
+    <li>Exploring Sprout, our digital direction at midterm</li>
+  </ul>
+  <p>Yun led the zoning direction and the interactive 3D model, and Chloe led the modular furniture direction and the AI renderings of each zone. This case study will focus on how co-designing with neurodivergent students shaped our decisions.</p>
+</section>
+
+<section class="sec">
+  <p class="label">User problem</p>
+  <h2>Students don't know what the Greenhouse is for, and seeing anyone inside makes it feel taken.</h2>
+  <p>The room sits right by the entrance and security desk with glass walls on both sides, so it feels exposed. One person on the couch is enough for others to walk away.</p>
+  <div class="quote"><p>"Whenever my friends and I see two or three people already there, we're like, 'Okay, let's find another place. This place is occupied.'"</p><p class="who">Gregory resident</p></div>
+  <div class="quote"><p>"I also would probably get a little self-conscious if there were windows where people could easily see me."</p><p class="who">Neurodivergent student</p></div>
+</section>
+
+<section class="sec">
+  <p class="label">Stakeholder problem</p>
+  <h2>Gregory has a lounge residents walk past every day, and a $500 to $1,000 budget to change that.</h2>
+  <p>Dr. Roberson needed changes she could order through Amazon that reused existing furniture, kept the student mural, and didn't turn the room into another study space.</p>
+</section>
+
+<section class="sec">
+  <p class="label">Understanding the current experience</p>
+  <h2>Mapping what it feels like to sit in the room, from the vent hum to who can see you.</h2>
+  <figure class="fig"><img src="assets/sensory-map.webp" alt="Sensory map of the Greenhouse floor plan marking noise, smell, light, and crowding"></figure>
+  <p style="margin-top:32px">The vents hum constantly, the room runs hot with no way to change it, and it's dim at night. Glass on both sides gives passersby and the security desk a direct view in.</p>
+</section>
+
+<section class="sec">
+  <p class="label">Research</p>
+  <h2>We engaged 6 neurodivergent students, 35 residents, and 6+ experts, with each method building on the last.</h2>
+  <div class="row3">
+    <figure><img src="assets/method-map.webp" alt="Residents marking favorite campus spots on maps"><p class="cap"><b>Map survey.</b> None of 23 residents picked the Greenhouse</p></figure>
+    <figure><img src="assets/method-cards.webp" alt="Image cards on a table for card sorting"><p class="cap"><b>Card sorting.</b> 6 of 9 picked a cozy corner</p></figure>
+    <figure><img src="assets/method-interviews.webp" alt="Two students talking with interview cards"><p class="cap"><b>Interviews.</b> No clear reason to go in</p></figure>
+  </div>
+  <p style="margin-top:32px">Since neurodivergent students were our lead users, we designed the interviews to take as little effort as possible:</p>
+  <ul style="margin-top:16px">
+    <li>They picked the format: in person, Zoom, walking around, or text</li>
+    <li>We sent questions ahead of time, so there were no surprises</li>
+    <li>They could skip any question or stop anytime</li>
+    <li>They chose their own words for how they identify</li>
+  </ul>
+  <p>Across all three methods, students wanted to be around others without having to interact, with quiet that lasts, warm light, and a space that feels homey rather than sterile.</p>
+</section>
+
+<section class="sec">
+  <p class="label">Framing the problem</p>
+  <h2>How might we make the Greenhouse feel <span class="blue">welcoming</span>, <span class="blue">comfortable</span>, and <span class="blue">clear</span> to anyone who walks in, even when others are already there?</h2>
+</section>
+
+<section class="sec">
+  <p class="label">Initial explorations</p>
+  <h2>At midterm, each of us led one direction that answered the same insight.</h2>
+  <div class="row3">
+    <figure><img src="assets/dir-digital.webp" alt="Sprout app screens showing Greenhouse info and events"><p class="cap"><b>Sprout</b> (me). An app showing what the space is like before you walk in</p></figure>
+    <figure><img src="assets/dir-spatial.webp" alt="Overhead render with observe, retreat, and connect areas"><p class="cap"><b>Zoning</b> (Yun). Areas that go from retreat to social</p></figure>
+    <figure><img src="assets/dir-physical.webp" alt="Board of modular furniture pieces"><p class="cap"><b>Modular furniture</b> (Chloe). Pieces that shift from private to social</p></figure>
+  </div>
+  <p style="margin-top:32px">I designed Sprout to get more students using the space and to show what it's like before they walk in: what the room is for, what's happening tonight, and how busy it is.</p>
+</section>
+
+<section class="sec">
+  <p class="label">Narrowing down</p>
+  <h2>More interviews showed the room itself was the barrier, so we moved forward with zoning.</h2>
+  <p>An app or new furniture alone couldn't fix a room with no clear purpose. We carried over the best of the other two: Sprout's goal of knowing what a space is for became zone signs, and the furniture's retreat-to-social gradient shaped the zones. We also renamed the room the Treehouse to make it less confusing and more inviting.</p>
+  <div class="row3">
+    <figure><img src="assets/sketch-1.webp" alt="Whiteboard sketch of a calm zone and a chatty zone"><p class="cap">Calm vs. chatty</p></figure>
+    <figure><img src="assets/sketch-2.webp" alt="Drawing a path from social to calm on a whiteboard plan"><p class="cap">Quieter farther from the door</p></figure>
+    <figure><img src="assets/sketch-3.webp" alt="Whiteboard titled Treehouse with zone notes"><p class="cap">Naming the Treehouse</p></figure>
+  </div>
+  <figure class="fig"><img src="assets/zoning-plan.webp" alt="Floor plan with the Clubhouse by the entrance and the Hideout, Den, and Nest along the windows"><p class="cap">The social Clubhouse goes where people already talk, and the calmer zones go along the windows</p></figure>
+</section>
+
+<section class="sec">
+  <p class="label">Usability testing</p>
+  <h2>We set up the room and told neurodivergent students, "feel free to move things around into how you'd like it."</h2>
+  <p>We tested three hypotheses in the actual room with dividers, covered glass, and full-scale foam fins. Students showed us that:</p>
+  <ul style="margin-top:16px">
+    <li>The Nest was their favorite spot, to read and take calls</li>
+    <li>Facing the security desk light felt like getting "flash-banged"</li>
+    <li>Echo bothered them more than the vent hum</li>
+    <li>The room ran hot, and they wanted standing fans</li>
+  </ul>
+  <div class="row2">
+    <figure><img src="assets/codesign-main.webp" alt="The Greenhouse at night set up with dividers and plants for testing"><p class="cap">Testing setup</p></figure>
+    <figure><img src="assets/proto-fins.webp" alt="Pink foam fins held upright at different spacings"><p class="cap">Full-scale foam fins</p></figure>
+  </div>
+  <div class="scroll">
+    <table class="tbl">
+      <thead><tr><th>Hypothesis</th><th>Result</th><th>What we found</th></tr></thead>
+      <tbody>
+        <tr><td>Zoning</td><td><span class="tag">Partly confirmed</span></td><td>Zones were clear, but we only tested one student at a time</td></tr>
+        <tr><td>Visual privacy</td><td><span class="tag yes">Confirmed</span></td><td>Frosted glass and fins made facing outside comfortable</td></tr>
+        <tr><td>Acoustics</td><td><span class="tag">Partly confirmed</span></td><td>Less echoey, but we still need real sound readings</td></tr>
+        <tr><td>Temperature</td><td><span class="tag new">New finding</span></td><td>Heat mattered more than we expected</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:32px">Feedback from students, experts, our teaching team, and Dr. Roberson shaped the final design:</p>
+  <ul style="margin-top:16px">
+    <li>Tall fins at the entrance felt closed off → shorter fins by the door</li>
+    <li>Students wanted a spot for laptops and books → a shelf by the whiteboard</li>
+    <li>Signs should say what you can do there → signs that describe each zone</li>
+    <li>Tables get loud and paths are tight → fewer seats and more space between zones</li>
+    <li>Keep the mural and furniture → dividers go around the mural, and lower cost versions reuse furniture</li>
+  </ul>
+</section>
+
+<section class="sec">
+  <p class="label">Final design</p>
+  <h2>The Treehouse splits one room into four zones, from alone to social, so no one person makes it feel taken.</h2>
+</section>
+
+<div class="annot">
+  <div class="side l">
+    <div class="note" style="top:55%"><h3>Hideout</h3><p>Two soft armchairs tucked away, for time alone or a quiet one-on-one</p></div>
+    <div class="note" style="top:80%"><h3>Den</h3><p>A long counter with warm lamps, for focusing alone together</p></div>
+  </div>
+  <img src="assets/topdown.webp" alt="Top-down render of the final Treehouse layout with all four zones">
+  <div class="side r">
+    <div class="note" style="top:12%"><h3>Clubhouse</h3><p>A social space by the entrance and kitchen, with whiteboards and a curved couch</p></div>
+    <div class="note" style="top:66%"><h3>Nest</h3><p>A quiet corner between fin walls facing the garden, for one or two</p></div>
+  </div>
+</div>
+
+<section class="sec" style="margin-top:48px">
+  <div class="row2" style="margin-top:0">
+    <figure><img src="assets/zone-clubhouse.webp" alt="Render of the Clubhouse with a curved green couch and fin walls"><p class="cap">Clubhouse</p></figure>
+    <figure><img src="assets/zone-nest.webp" alt="Render of the Nest with two armchairs between fin walls"><p class="cap">Nest</p></figure>
+    <figure><img src="assets/zone-den.webp" alt="Render of the Den with a long counter and table lamps"><p class="cap">Den</p></figure>
+    <figure><img src="assets/zone-hideout.webp" alt="Render of the Hideout with two armchairs behind a bookshelf"><p class="cap">Hideout</p></figure>
+  </div>
+  <p class="cap">Zone renderings by Chloe Wang</p>
+  <figure class="fig"><img src="assets/fin-drawing.webp" alt="Fin wall drawings showing a 3 inch gap at about 30 degrees, a vinyl core with felt, and a weighted base"></figure>
+  <p style="margin-top:32px">The fin walls came straight out of testing: a 3 inch gap at about 30 degrees felt the most private, and they're shorter at the entrance so the room doesn't feel closed off. A mass-loaded vinyl core with felt on one side blocks and softens sound, and a weighted base means nothing gets mounted to the walls.</p>
+</section>
+
+<section class="sec">
+  <p class="label">Interactive 3D model</p>
+  <h2>Yun built a 3D model you can walk through, switching between all three budget versions.</h2>
+  <a class="model" href="https://idealist-sangyun-lee.vercel.app/greenhouse">
+    <img src="assets/yun-model.webp" alt="Interactive 3D model of the Treehouse with markers on design details">
+    <span class="btn">Explore the 3D model by Yun Lee →</span>
+  </a>
+</section>
+
+<section class="sec">
+  <p class="label">Making it buildable</p>
+  <h2>I turned Dr. Roberson's constraints into two lower cost versions that keep the same four zones.</h2>
+  <p>A design that only works with no budget would likely never get built. I sourced every item through Amazon and built the materials lists she can order from directly, reusing furniture wherever we could.</p>
+  <div class="row2">
+    <figure><img src="assets/low-render.webp" alt="Render of the low cost version with folding screens"><p class="cap"><b>Low cost.</b> Folding screens and reused furniture</p></figure>
+    <figure><img src="assets/med-render.webp" alt="Render of the medium cost version with accordion dividers"><p class="cap"><b>Medium cost.</b> Accordion dividers and a new carpet</p></figure>
+  </div>
+  <div class="scroll">
+    <table class="tbl">
+      <thead><tr><th>Low cost</th><th>Total</th><th>Medium cost</th><th>Total</th></tr></thead>
+      <tbody>
+        <tr><td>Folding walls (3)</td><td>$167.97</td><td>Accordion dividers (3)</td><td>$569.97</td></tr>
+        <tr><td>Whiteboard wallpaper (2)</td><td>$87.90</td><td>Carpet</td><td>$86.39</td></tr>
+        <tr><td>Coffee table</td><td>$62.99</td><td>Beanbag</td><td>$57.99</td></tr>
+        <tr><td>Floor lamps (3)</td><td>$59.94</td><td>Standing fan</td><td>$54.95</td></tr>
+        <tr><td>Standing fan</td><td>$54.95</td><td>Whiteboard wallpaper</td><td>$43.95</td></tr>
+        <tr><td>Frosted window film (7)</td><td>$32.83</td><td>Floor lamps (2)</td><td>$39.96</td></tr>
+        <tr><td>Zone signs, made by us</td><td>$0</td><td>Frosted window film (7)</td><td>$32.83</td></tr>
+        <tr><td>Couches, tables, chairs</td><td>Reused</td><td>Plant divider</td><td>$32.44</td></tr>
+        <tr class="total"><td>With tax and shipping</td><td>$513.24</td><td>With tax and shipping</td><td>$1,010.33</td></tr>
+      </tbody>
+    </table>
   </div>
 </section>
 
-<!-- INTRO -->
-<section>
-  <div class="wrap narrow">
-    <h2>Introduction</h2>
-    <p class="lead">The Greenhouse is a lounge in Gregory College House, a Penn dorm. It's right by the entrance, it has glass walls on both sides, and almost no one uses it.</p>
-    <p>For a semester-long design studio (IPD 5280 / ARCH 7280), my team partnered with Dr. Roberson, Gregory's house director, to redesign it for all residents while centering neurodivergent students. We pretty much did everything together: sensory mapping, interviews, zoning, testing, and developing the designs.</p>
-
-    <div class="credits">
-      <div>
-        <p class="label">What I led</p>
-        <ul>
-          <li>Communication with Dr. Roberson, our stakeholder, all semester</li>
-          <li>The low and medium cost budget plans and materials lists</li>
-          <li>Most of our final presentation and its visual system</li>
-          <li>Sprout, the digital direction I explored at midterm</li>
-        </ul>
-      </div>
-      <div>
-        <p class="label">What my teammates led</p>
-        <ul>
-          <li><strong>Yun Lee:</strong> the zoning direction, plus the interactive 3D model and digital renderings</li>
-          <li><strong>Chloe Wang:</strong> the modular furniture direction, plus the AI renderings of each zone</li>
-        </ul>
-      </div>
-    </div>
-
-    <p>This case study focuses on how co-designing with neurodivergent students shaped each decision, and how we turned an ideal design into versions Gregory can actually afford.</p>
-  </div>
+<section class="sec">
+  <p class="label">Impact</p>
+  <h2>Dr. Roberson can order the materials in the spring and launch the Treehouse in the fall.</h2>
+  <p>We handed off the materials lists, three floor plans, the 3D model, and our renderings. Next, we'd want to test with groups instead of one student at a time, get facilities approval to move plants outdoors, and figure out how to keep the room from running hot.</p>
 </section>
 
-<!-- PROBLEMS -->
-<section class="tint">
-  <div class="wrap narrow">
-    <p class="eyebrow">User problem</p>
-    <p class="statement">Students don't know what the room is for, and <em>seeing anyone else inside makes it feel occupied.</em></p>
-    <div class="quotes">
-      <blockquote>"What the hell am I supposed to do in the Greenhouse?"<cite>Gregory resident</cite></blockquote>
-      <blockquote>"Whenever my friends and I see two or three people already there, we're like, 'Okay, let's find another place. This place is occupied.'"<cite>Gregory resident</cite></blockquote>
-      <blockquote>"There's nothing more irritating than wanting to use a lounge… but then there's two people there… That just feels kind of awkward and strange."<cite>Neurodivergent student</cite></blockquote>
-      <blockquote>"I also would probably get a little self-conscious if there were windows where people could easily see me."<cite>Neurodivergent student</cite></blockquote>
-    </div>
-
-    <p class="eyebrow" style="margin-top:56px">Stakeholder problem</p>
-    <p class="statement">Gregory has a lounge residents walk past every day, and <em>a $500 to $1,000 budget</em> to change that.</p>
-    <p>Dr. Roberson needed something she could order through Amazon, that reused existing furniture, kept the student mural, and didn't turn the room into another study space.</p>
-  </div>
-</section>
-
-<!-- CURRENT EXPERIENCE -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Understanding the current experience</h2>
-      <p>We started by spending time in the room and mapping what it feels like to be there: what you hear, what you see, and who can see you.</p>
-    </div>
-    <div class="g3 block">
-      <figure class="cover"><img src="assets/site-gregory.webp" alt="Exterior of Gregory College House, a brick dorm building" loading="lazy"><figcaption>Gregory College House</figcaption></figure>
-      <figure class="cover"><img src="assets/site-greenhouse.webp" alt="The Greenhouse lounge with a glass roof and walls, students on couches" loading="lazy"><figcaption>The Greenhouse</figcaption></figure>
-      <figure class="cover"><img src="assets/site-kitchen.webp" alt="The attached kitchen with wood cabinets and a center island" loading="lazy"><figcaption>Attached kitchen</figcaption></figure>
-    </div>
-    <div class="block split">
-      <figure><img src="assets/sensory-map.webp" alt="Sensory map of the Greenhouse floor plan with colored areas marking noise, smell, light, and crowding" loading="lazy"><figcaption>Sensory map of the room today</figcaption></figure>
-      <div class="rows">
-        <div><h4>Sound</h4><p>Constant hum from the vents, plus noise from the kitchen and entrance</p></div>
-        <div><h4>Light</h4><p>Dim at night, with harsh sun at certain hours</p></div>
-        <div><h4>Temperature</h4><p>Runs very hot, with no way to change it from the room</p></div>
-        <div><h4>Sightlines</h4><p>Glass on both sides, with a direct view to the security desk</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- RESEARCH -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Research</h2>
-      <p>We engaged 6 neurodivergent students, 35 Gregory residents, and 6+ experts. Each method built on the last.</p>
-    </div>
-    <div class="g3 block">
-      <div><figure class="cover"><img src="assets/method-map.webp" alt="Residents marking favorite campus spots on printed maps" loading="lazy"></figure>
-        <h4 class="cap">Map survey</h4><p class="small">23 residents marked their favorite campus spots. They leave Gregory to study and socialize, and none picked the Greenhouse.</p></div>
-      <div><figure class="cover"><img src="assets/method-cards.webp" alt="Printed image cards laid out on a table for card sorting" loading="lazy"></figure>
-        <h4 class="cap">Card sorting</h4><p class="small">6 of 9 residents picked a cozy corner. They wanted to be around others without having to interact.</p></div>
-      <div><figure class="cover"><img src="assets/method-interviews.webp" alt="Two students talking while holding interview cards" loading="lazy"></figure>
-        <h4 class="cap">Interviews</h4><p class="small">The room had no clear purpose, and it felt intrusive to walk in when someone was already there.</p></div>
-    </div>
-
-    <div class="block split flip">
-      <div>
-        <h3>Designing the interviews around neurodivergent students</h3>
-        <p>Neurodivergent students were our lead users, so we tried to make participating take as little effort as possible:</p>
-        <ul>
-          <li>They picked the format: in person, Zoom, walking around, or text</li>
-          <li>We sent questions ahead of time, so there were no surprises</li>
-          <li>They could skip any question or stop anytime</li>
-          <li>They chose their own words for how they identify</li>
-        </ul>
-      </div>
-      <figure class="cover"><img src="assets/resident-corner.webp" alt="A sunny corner of the Greenhouse with round papasan chairs and a leather armchair" loading="lazy"><figcaption>One resident already used this corner most mornings for the cozy seats and sunlight</figcaption></figure>
-    </div>
-
-    <div class="block">
-      <h3>What neurodivergent students told us they need</h3>
-      <div class="g2 rows">
-        <div><p class="label">A way to step away</p><blockquote>"If there's a social space, it could kind of be subdivided into different spaces."</blockquote></div>
-        <div><p class="label">Quiet that lasts</p><blockquote>"Minimizing background noise, whether it be like HVAC systems or plumbing… is very important."</blockquote></div>
-        <div><p class="label">Warm and varied light</p><blockquote>"I like when it's not just one light source, but multiple."</blockquote></div>
-        <div><p class="label">Homey, not sterile</p><blockquote>"My brain needs irregularity."</blockquote></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- HMW -->
-<section class="tint">
-  <div class="wrap narrow center">
-    <p class="eyebrow">Framing the problem</p>
-    <p class="statement">How might we make the Greenhouse feel welcoming to <em>anyone who walks in,</em> whether they want to be alone or with friends, even when others are already there?</p>
-  </div>
-</section>
-
-<!-- EXPLORATIONS -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Initial explorations</h2>
-      <p>At midterm, each of us led one direction that answered the same insight: students want to be around others without having to engage.</p>
-    </div>
-
-    <div class="block split">
-      <figure class="cover"><img src="assets/dir-digital.webp" alt="Three phone screens from the Sprout app showing Greenhouse info, tonight's events, and an event page" loading="lazy"></figure>
-      <div>
-        <p class="label">Digital · led by me</p>
-        <h3>Sprout</h3>
-        <p>An app to get more students using the space and show what it's like before they walk in: what the room is for, what's happening tonight, and how busy it is.</p>
-        <p class="small">We didn't move forward with Sprout, but its core idea stayed. Knowing what a space is for before you walk in became the zone signs in the final design.</p>
-      </div>
-    </div>
-
-    <div class="g2 block">
-      <div>
-        <figure class="cover"><img src="assets/dir-spatial.webp" alt="Overhead render of the Greenhouse with callouts for observe, retreat, and connect areas" loading="lazy"></figure>
-        <p class="label cap">Spatial · led by Yun</p>
-        <h3>Zoning</h3>
-        <p>Rethinking the room itself, with areas that go from retreat to social.</p>
-      </div>
-      <div>
-        <figure class="cover"><img src="assets/dir-physical.webp" alt="A board of modular furniture pieces and configuration sketches" loading="lazy"></figure>
-        <p class="label cap">Physical · led by Chloe</p>
-        <h3>Modular furniture</h3>
-        <p>Seating, tables, and planters that shift from private retreat to open social seating.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- NARROWING -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Narrowing down</h2>
-      <p>More interviews made it clear the biggest barrier was the room itself: no clear purpose, and one person made it feel taken. An app or new furniture alone wouldn't fix that.</p>
-    </div>
-
-    <div class="decision">
-      <p class="tag">Decision</p>
-      <div>
-        <h3>Go with zoning, and carry over the best of the other two</h3>
-        <p class="why">Sprout's goal of knowing what the space is for became zone signs, and the modular furniture's retreat-to-social gradient shaped the zones.</p>
-      </div>
-    </div>
-
-    <div class="g3 block">
-      <figure class="cover"><img src="assets/sketch-1.webp" alt="Whiteboard sketch splitting the room into a calm zone and a chatty zone" loading="lazy"><figcaption>Calm vs. chatty</figcaption></figure>
-      <figure class="cover"><img src="assets/sketch-2.webp" alt="A teammate drawing a path from social to calm on a whiteboard plan" loading="lazy"><figcaption>Quieter the farther you go from the entrance</figcaption></figure>
-      <figure class="cover"><img src="assets/sketch-3.webp" alt="Whiteboard titled Treehouse with zone notes and lighting ideas" loading="lazy"><figcaption>Naming it the Treehouse</figcaption></figure>
-    </div>
-
-    <div class="block split">
-      <div>
-        <h3>The Treehouse</h3>
-        <p>One room split into four zones, from alone to social, so seeing someone in one zone doesn't mean the whole room is taken.</p>
-        <p>We renamed it to make the space less confusing and more inviting, whether you come alone or with friends.</p>
-        <blockquote class="muted">"When I first heard 'Greenhouse,' I thought Gregory literally had a mini garden or farm."</blockquote>
-        <div class="zone-strip block">
-          <div style="--c:var(--hideout)"><h4>Hideout</h4><p class="small">Alone or one-on-one</p></div>
-          <div style="--c:var(--den)"><h4>Den</h4><p class="small">Alone together</p></div>
-          <div style="--c:var(--nest)"><h4>Nest</h4><p class="small">Alone or one-on-one</p></div>
-          <div style="--c:var(--clubhouse)"><h4>Clubhouse</h4><p class="small">Small group</p></div>
-        </div>
-      </div>
-      <figure><img src="assets/zoning-plan.webp" alt="Floor plan: the Clubhouse by the entrance and kitchen, and the Hideout, Den, and Nest along the windows" loading="lazy"><figcaption>The chatty zone goes where people already talk, by the door and kitchen. Calmer zones go along the windows.</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- TESTING -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Usability testing</h2>
-      <p>Before finalizing anything, we tested three hypotheses in the actual room with neurodivergent students. Instead of showing them a finished concept, we set up the room and said, "feel free to move things around into how you'd like it."</p>
-    </div>
-
-    <div class="g3 block">
-      <div><figure class="cover"><img src="assets/proto-zones.webp" alt="The Greenhouse with furniture rearranged into zones using temporary dividers" loading="lazy"></figure>
-        <p class="label cap">Hypothesis 1 · Zoning</p><p>Four zones will let students use an open spot even when others are there</p></div>
-      <div><figure class="cover"><img src="assets/proto-glass.webp" alt="Glass wall covered with paper to simulate frosted glass" loading="lazy"></figure>
-        <p class="label cap">Hypothesis 2 · Visual privacy</p><p>Frosting the glass and adding plants outside will reduce the fishbowl effect</p></div>
-      <div><figure class="cover"><img src="assets/proto-fins.webp" alt="Tall pink foam fins held upright at different spacings" loading="lazy"></figure>
-        <p class="label cap">Hypothesis 3 · Acoustics</p><p>Sound-absorbing partitions will make the room feel less noisy</p></div>
-    </div>
-
-    <div class="block split">
-      <div>
-        <figure class="wide"><img src="assets/codesign-main.webp" alt="The Greenhouse at night set up with dividers, red chairs, and plants for a co-design session" loading="lazy"></figure>
-        <div class="g2 pair">
-          <figure class="cover"><img src="assets/codesign-a.webp" alt="Students sitting together on a couch during a co-design session" loading="lazy"></figure>
-          <figure class="cover"><img src="assets/codesign-b.webp" alt="A student sitting in a papasan chair by the window" loading="lazy"></figure>
-        </div>
-      </div>
-      <div>
-        <h3>What we found</h3>
-        <ul>
-          <li>The Nest was their favorite spot, to read and take phone calls</li>
-          <li>Facing the security desk from the Den meant glaring light, which one student said felt like getting "flash-banged"</li>
-          <li>Echo bothered them more than the vent hum, and just moving the rug helped</li>
-          <li>The room ran hot, and they asked for standing fans</li>
-        </ul>
-        <blockquote>"I think I would use the space if it was redone this way."</blockquote>
-      </div>
-    </div>
-
-    <div class="block scroll-x">
-      <table class="table">
-        <thead><tr><th>Hypothesis</th><th>Result</th><th>Why</th></tr></thead>
-        <tbody>
-          <tr><td>Zoning</td><td><span class="pill partly">Partly confirmed</span></td><td>Basic dividers made the zones clear, but we tested one student at a time, not groups</td></tr>
-          <tr><td>Visual privacy</td><td><span class="pill yes">Confirmed</span></td><td>With frosted glass and fin walls, students felt comfortable facing outside</td></tr>
-          <tr><td>Acoustics</td><td><span class="pill partly">Partly confirmed</span></td><td>The room felt less echoey, but we still need real sound readings</td></tr>
-          <tr><td>Temperature</td><td><span class="pill new">New finding</span></td><td>Heat mattered more than we expected</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="block">
-      <h3>What we heard and what we changed</h3>
-      <div class="scroll-x">
-        <table class="table">
-          <thead><tr><th>From</th><th>What we heard</th><th>What we changed</th></tr></thead>
-          <tbody>
-            <tr><td class="who">Students</td><td>Tall fins at the entrance felt closed off</td><td>Shorter fins by the entrance, taller at the sides</td></tr>
-            <tr><td class="who">Students</td><td>They wanted a spot for laptops and books</td><td>A shelf next to the whiteboard</td></tr>
-            <tr><td class="who">Experts</td><td>Signs should say what you can do there</td><td>Signs that describe each zone</td></tr>
-            <tr><td class="who">Teaching team</td><td>Tables get loud and paths are tight</td><td>Fewer seats and more space between zones</td></tr>
-            <tr><td class="who">Dr. Roberson</td><td>Keep the mural and existing furniture</td><td>Dividers go around the mural, and the low and medium versions reuse furniture</td></tr>
-            <tr><td class="who">Dr. Roberson</td><td>Events bring food and foot traffic</td><td>Food stays in the kitchen, and events happen in the room</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FINAL -->
-<section>
-  <div class="wrap">
-    <div class="narrow">
-      <h2>Final design</h2>
-      <p>Our ideal, high cost version of the Treehouse. Renderings of each zone by Chloe.</p>
-    </div>
-
-    <article class="zone" style="--c:var(--clubhouse)">
-      <figure class="cover"><img src="assets/zone-clubhouse.webp" alt="Render of the Clubhouse with a curved green couch in front of wood fin walls and the mural" loading="lazy"></figure>
-      <div>
-        <p class="tagline">Clubhouse</p>
-        <h3>A social space by the entrance and kitchen</h3>
-        <p>For friends hanging out and anyone dropping in. Fin walls and a rug soften echo, and whiteboards give people a reason to stay.</p>
-      </div>
-    </article>
-    <article class="zone" style="--c:var(--hideout)">
-      <figure class="cover"><img src="assets/zone-hideout.webp" alt="Render of the Hideout with two soft armchairs by the window behind a bookshelf" loading="lazy"></figure>
-      <div>
-        <p class="tagline">Hideout</p>
-        <h3>A relaxing corner to recharge</h3>
-        <p>Two soft armchairs tucked behind a bookshelf, for time alone or a quiet one-on-one without leaving the room.</p>
-      </div>
-    </article>
-    <article class="zone" style="--c:var(--den)">
-      <figure class="cover"><img src="assets/zone-den.webp" alt="Render of the Den with a long wooden counter, stools, and table lamps facing the windows" loading="lazy"></figure>
-      <div>
-        <p class="tagline">Den</p>
-        <h3>A table for focusing, alone together</h3>
-        <p>A long counter with warm table lamps instead of overheads, for studying near others with no pressure to talk.</p>
-      </div>
-    </article>
-    <article class="zone" style="--c:var(--nest)">
-      <figure class="cover"><img src="assets/zone-nest.webp" alt="Render of the Nest with two armchairs on a rug between wood fin walls, facing the garden" loading="lazy"></figure>
-      <div>
-        <p class="tagline">Nest</p>
-        <h3>A quiet corner for one or two</h3>
-        <p>Two armchairs between fin walls facing the garden, for reading, talking, or taking calls.</p>
-      </div>
-    </article>
-
-    <a class="model-card block" href="https://idealist-sangyun-lee.vercel.app/greenhouse">
-      <figure><img src="assets/yun-model.webp" alt="Interactive 3D model of the Treehouse in a browser, with red dots marking design details" loading="lazy"></figure>
-      <div>
-        <p class="label">Interactive 3D model by Yun Lee</p>
-        <h3>Walk through the Treehouse yourself</h3>
-        <p class="small">Switch between the low, medium, and high cost versions, jump to each zone, and read the stories behind each detail.</p>
-        <span class="btn">Explore the 3D model →</span>
-      </div>
-    </a>
-
-    <div class="block split">
-      <figure><img src="assets/fin-drawing.webp" alt="Drawings of the fin wall: front elevation, top view with a 3 inch gap at 30 degrees, and a section showing wood fin, felt, vinyl core, and weighted base" loading="lazy"></figure>
-      <div>
-        <h3>Fin walls, shaped by testing</h3>
-        <div class="rows">
-          <div><p class="label">Gap and tilt</p><p>3 inches at about 30 degrees, the most private combination we tested</p></div>
-          <div><p class="label">Material</p><p>Wood fins with a mass-loaded vinyl core and felt on one side, to block and soften sound without closing the zones off</p></div>
-          <div><p class="label">Height</p><p>Shorter at the entrance so the room doesn't feel closed off</p></div>
-          <div><p class="label">Base</p><p>Freestanding on a weighted base with floor pads, so nothing gets mounted to the walls</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BUDGET -->
-<section class="tint">
-  <div class="wrap">
-    <div class="narrow">
-      <p class="eyebrow">My lead</p>
-      <h2>Making it buildable</h2>
-      <p>A design that only works with no budget would likely never get built. I worked with Dr. Roberson to turn her constraints into two more versions that keep the same four zones, and built the materials list she can order from directly.</p>
-    </div>
-
-    <div class="budget block">
-      <div><p class="label">Low cost</p><p class="price">$513.24</p><p class="small">Folding screens, reused furniture, and the existing rug</p></div>
-      <div><p class="label">Medium cost</p><p class="price">$1,010.33</p><p class="small">Accordion dividers, a new carpet, and a plant divider</p></div>
-      <div><p class="label">High cost</p><p class="price">No set limit</p><p class="small">Custom fin walls, new furniture, flooring, and AC controls</p></div>
-    </div>
-
-    <div class="g2 block">
-      <div>
-        <div class="g2 pair"><figure class="plan"><img src="assets/low-plan.webp" alt="Top-down plan of the low cost version" loading="lazy"></figure><figure class="plan"><img src="assets/low-render.webp" alt="Render of the low cost version with folding screens and the existing rug" loading="lazy"></figure></div>
-        <h3 class="cap">Low cost · up to $500</h3>
-        <table class="table compact">
-          <thead><tr><th>Item</th><th>Qty</th><th>Total</th></tr></thead>
-          <tbody>
-            <tr><td>Folding walls</td><td>3</td><td>$167.97</td></tr>
-            <tr><td>Whiteboard wallpaper</td><td>2</td><td>$87.90</td></tr>
-            <tr><td>Coffee table</td><td>1</td><td>$62.99</td></tr>
-            <tr><td>Floor lamps</td><td>3</td><td>$59.94</td></tr>
-            <tr><td>Standing fan</td><td>1</td><td>$54.95</td></tr>
-            <tr><td>Frosted window film</td><td>7</td><td>$32.83</td></tr>
-            <tr><td>Laser-cut zone signs</td><td>4</td><td>Made by us</td></tr>
-            <tr><td>Couches, tables, chairs, beanbag</td><td></td><td>Reused</td></tr>
-            <tr class="total"><td>Total with tax and shipping</td><td></td><td>$513.24</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div>
-        <div class="g2 pair"><figure class="plan"><img src="assets/med-plan.webp" alt="Top-down plan of the medium cost version" loading="lazy"></figure><figure class="plan"><img src="assets/med-render.webp" alt="Render of the medium cost version with accordion dividers by the couch" loading="lazy"></figure></div>
-        <h3 class="cap">Medium cost · about $1,000</h3>
-        <table class="table compact">
-          <thead><tr><th>Item</th><th>Qty</th><th>Total</th></tr></thead>
-          <tbody>
-            <tr><td>Accordion dividers</td><td>3</td><td>$569.97</td></tr>
-            <tr><td>Carpet</td><td>1</td><td>$86.39</td></tr>
-            <tr><td>Beanbag</td><td>1</td><td>$57.99</td></tr>
-            <tr><td>Standing fan</td><td>1</td><td>$54.95</td></tr>
-            <tr><td>Whiteboard wallpaper</td><td>1</td><td>$43.95</td></tr>
-            <tr><td>Floor lamps</td><td>2</td><td>$39.96</td></tr>
-            <tr><td>Frosted window film</td><td>7</td><td>$32.83</td></tr>
-            <tr><td>Plant divider</td><td>1</td><td>$32.44</td></tr>
-            <tr class="total"><td>Total with tax and shipping</td><td></td><td>$1,010.33</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- IMPACT -->
-<section>
-  <div class="wrap narrow">
-    <h2>Impact and next steps</h2>
-    <p>We handed off the materials lists with Amazon links, three floor plans, the 3D model, and our renderings to Dr. Roberson. The plan is to order in the spring and launch in the fall, with RAs resetting the room after events and the house coordinator handling heat issues.</p>
-    <p>A few things are still open: whether students will use a zone when others are already there (we tested one at a time), whether facilities will approve moving plants outdoors, and how to keep the room from running hot.</p>
-  </div>
-</section>
-
-<!-- LEARNINGS -->
-<section>
-  <div class="wrap narrow">
-    <h2>What did I learn?</h2>
-    <ol class="learnings">
-      <li><h3>Small physical details decide whether someone stays</h3><p>I'm used to designing digital experiences, so it was eye-opening to see how much glare, echo, or feeling watched shifted how the room felt. We came in focused on vent noise, and students showed us what actually mattered.</p></li>
-      <li><h3>Let people change the design, not just react to it</h3><p>Our best feedback came from telling students to move things around themselves. Handing over control got more honest answers than showing a polished concept.</p></li>
-      <li><h3>Constraints are part of the design</h3><p>Working with Dr. Roberson all semester taught me that the version that gets built matters most. Designing the low and medium versions forced us to figure out which parts of the idea were essential.</p></li>
-    </ol>
-  </div>
+<section class="sec">
+  <p class="label">What did I learn?</p>
+  <h2>Coming from digital products, this semester changed how I think about designing for people.</h2>
+  <p>Here are some of my most impactful takeaways:</p>
+  <ol class="learn">
+    <li><b>Small physical details decide whether someone stays.</b>It was eye-opening to see how much glare, echo, or feeling watched shifted how the room felt. We came in focused on the vent noise, and students showed us what actually mattered.</li>
+    <li><b>Letting people change the design gets more honest feedback.</b>Telling students to move things around themselves gave us better answers than showing a polished concept would have.</li>
+    <li><b>Constraints are part of the design.</b>Working with Dr. Roberson all semester taught me that the version that gets built matters most. The low and medium versions forced us to figure out which parts of the idea were essential.</li>
+  </ol>
 </section>
 
 </main>
-
 </body>
 </html>
